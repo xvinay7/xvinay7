@@ -47,4 +47,4 @@ I'm focused on becoming stronger in programming fundamentals while building prac
 
 ---
 
-⭐ Always learning. Always building.
+Building steadily. Learning deeply. Improving with every project.
