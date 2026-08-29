@@ -1,16 +1,50 @@
-## Hi there 👋
+# Hi, I'm Vinay 👋
 
-<!--
-**xvinay7/xvinay7** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### BCA Student | AI & Software Development
 
-Here are some ideas to get you started:
+I'm a BCA student focused on building strong fundamentals in programming, software development and AI.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I learn by building projects, understanding the fundamentals behind them, and improving them step by step.
+
+---
+
+## 🚀 What I'm Learning
+
+- Python
+- Java
+- Data Structures & Algorithms
+- Git & GitHub
+- AI & Machine Learning
+- Software Development
+
+---
+
+## 🔨 Projects
+
+### 🔎 Forensic AI Analyzer
+An AI-focused project exploring forensic analysis and intelligent detection.
+
+### 🛡️ Forensic Detector
+A Python-based project focused on detection and analysis.
+
+### 📍 Zone
+A location-based reminder application built with TypeScript.
+
+---
+
+## 🎯 My Approach
+
+> Learn the fundamentals.  
+> Build something real.  
+> Understand what I build.  
+> Improve it continuously.
+
+---
+
+## 📈 Currently
+
+I'm focused on becoming stronger in programming fundamentals while building practical projects and learning better software development practices.
+
+---
+
+⭐ Always learning. Always building.
